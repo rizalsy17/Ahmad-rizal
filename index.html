@@ -1,365 +1,180 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Ahmad Rizal E.S builds company websites, mobile apps, web apps, and APIs with Laravel, Golang, Vue, React, and Flutter.">
-<meta name="keywords" content="Ahmad Rizal, Web Developer, Company Website, Mobile App, Laravel, Golang, Vue, React, Flutter">
-<meta name="author" content="Ahmad Rizal">
-<meta name="theme-color" content="#0C0A24">
-<title>Ahmad Rizal | Websites, Mobile Apps &amp; Backend</title>
-
+<title>Website, Aplikasi Mobile & Sistem untuk Bisnis Anda | AR</title>
+<meta name="description" content="Jasa pembuatan website company profile, aplikasi mobile Android dan iOS, serta sistem dan dashboard untuk bisnis. Harga jelas mulai Rp 1,5 juta. Konsultasi tanpa kewajiban.">
+<meta name="theme-color" content="#0A2A5E">
+<link rel="canonical" href="https://ahmad-rizal-es.vercel.app/">
+<meta property="og:type" content="website"><meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Website, Aplikasi Mobile & Sistem untuk Bisnis Anda | AR"><meta property="og:description" content="Jasa pembuatan website company profile, aplikasi mobile Android dan iOS, serta sistem dan dashboard untuk bisnis. Harga jelas mulai Rp 1,5 juta. Konsultasi tanpa kewajiban.">
+<meta property="og:image" content="https://ahmad-rizal-es.vercel.app/assets/media/promo-poster.jpg">
+<link rel="icon" href="favicon.ico" sizes="64x64"><link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-46379W1K1M"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-46379W1K1M');
-  document.documentElement.classList.add('js');
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --bg:#0C0A24; --surf:rgba(255,255,255,.04); --line:rgba(255,255,255,.1);
-  --ink:#F3F1FF; --muted:#A7A3C9; --accent:#8B7CFF; --aqua:#4FE3F5;
-  --ease:cubic-bezier(.22,.8,.24,1);
-  --display:"Bricolage Grotesque","Hanken Grotesk",system-ui,sans-serif;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:6rem;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-::selection{background:var(--accent);color:#0C0A24}
-:focus-visible{outline:2px solid var(--aqua);outline-offset:4px;border-radius:8px}
-.wrap{max-width:70rem;margin:0 auto;padding:0 1.5rem}
-main{position:relative;z-index:1}
-
-/* ambient background */
-.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
-.aurora i:nth-child(1){width:40rem;height:40rem;left:-12rem;top:-14rem;background:#4B3BE0}
-.aurora i:nth-child(2){width:32rem;height:32rem;right:-10rem;top:10rem;background:#0E8FA8;animation-duration:28s;opacity:.35}
-@keyframes drift{to{transform:translate3d(6rem,5rem,0) scale(1.15)}}
-.glow{position:fixed;left:0;top:0;width:32rem;height:32rem;margin:-16rem 0 0 -16rem;border-radius:50%;background:radial-gradient(closest-side,rgba(139,124,255,.2),transparent);pointer-events:none;z-index:0;will-change:transform}
-
-/* header */
-header{position:fixed;top:max(.75rem,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:20;width:max-content;max-width:calc(100% - 1.5rem)}
-.pill{display:flex;align-items:center;gap:1.5rem;padding:.45rem .5rem .45rem 1.3rem;border:1px solid var(--line);border-radius:999px;background:rgba(18,14,52,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.logo{font:700 1rem var(--display);letter-spacing:-.01em}
-.pill nav{display:flex;gap:1.4rem;font-size:.92rem;color:var(--muted)}
-.pill nav a{transition:color .3s}.pill nav a:hover{color:var(--ink)}
-@media(max-width:640px){.pill nav .opt{display:none}.pill{gap:1rem}.pill nav{gap:1rem}}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--surf);transition:transform .35s var(--ease),background .3s,border-color .3s;will-change:transform}
-.btn:hover{border-color:rgba(255,255,255,.4)}
-.btn.p{background:linear-gradient(120deg,var(--accent),#6AA8FF);color:#0C0A24;border-color:transparent}
-.btn.s{padding:.55rem 1.1rem;font-size:.88rem}
-.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.25rem}
-
-/* hero */
-.hero{padding:clamp(7.5rem,14vw,10rem) 0 clamp(3rem,6vw,5rem);display:grid;gap:3rem;align-items:center}
-@media(min-width:980px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:3.5rem}}
-.me{display:inline-flex;align-items:center;gap:.7rem;padding:.35rem 1rem .35rem .35rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--muted);background:var(--surf)}
-.av0{position:relative;width:2rem;height:2rem;border-radius:50%;overflow:hidden;background:var(--accent);color:#0C0A24;display:grid;place-items:center;font-size:.7rem;font-weight:700}
-.av0 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.dot{width:.5rem;height:.5rem;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:ping 2.2s infinite}
-@keyframes ping{70%{box-shadow:0 0 0 .6rem rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
-h1{margin:1.5rem 0 0;font:800 clamp(2.5rem,5.6vw,4.9rem)/1.02 var(--display);letter-spacing:-.04em}
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
-.w>span{display:inline-block;transform:translateY(112%);animation:up .95s var(--ease) forwards;animation-delay:calc(var(--i)*75ms + 150ms)}
-@keyframes up{to{transform:none}}
-.lead{margin:1.5rem 0 0;max-width:32rem;color:var(--muted);font-size:1.12rem}
-.fade{opacity:0;animation:fade .9s var(--ease) forwards;animation-delay:calc(var(--i)*90ms + 600ms)}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-
-/* live build stage */
-.stage{position:relative;aspect-ratio:5/4.5;border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(160deg,rgba(139,124,255,.2),rgba(79,227,245,.05)),var(--surf);box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
-.stage::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/36px 36px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/36px 36px;opacity:.35;mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
-.scene{position:relative;width:100%;height:100%;display:grid;place-items:center;padding:1.25rem;animation:sceneIn .6s var(--ease)}
-@keyframes sceneIn{from{opacity:0;transform:scale(.96)}}
-.win{width:100%;max-width:27rem;background:#14113A;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -24px #000c}
-.bar{display:flex;gap:6px;align-items:center;padding:.65rem .9rem;border-bottom:1px solid var(--line);font-size:.7rem;color:var(--muted)}
-.bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.2)}.bar span{margin-left:.6rem}
-.pg{padding:1rem;display:grid;gap:.6rem}
-.b{height:.7rem;border-radius:8px;background:rgba(255,255,255,.13);animation:pop .65s var(--ease) both;animation-delay:calc(var(--d)*1ms)}
-.b.a{background:linear-gradient(90deg,var(--accent),var(--aqua))}
-.b.h{height:1.4rem}.b.k{height:1.8rem;width:6rem}.b.c{height:4.2rem;border-radius:12px}
-@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}}
-.nv{display:flex;gap:.5rem;align-items:center}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.3rem}
-.phone{width:10.5rem;aspect-ratio:9/18;border-radius:28px;border:2px solid rgba(255,255,255,.28);background:#14113A;padding:1rem .85rem;display:flex;flex-direction:column;gap:.7rem;box-shadow:0 30px 60px -24px #000c;animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px)}}
-.it{display:flex;gap:.55rem;align-items:center;animation:slide .6s var(--ease) both;animation-delay:calc(var(--d)*1ms)}
-@keyframes slide{from{opacity:0;transform:translateX(24px)}}
-.it u{width:1.7rem;height:1.7rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--aqua))}
-.it s{flex:1;display:grid;gap:.3rem;text-decoration:none}.it s i{display:block;height:.42rem;border-radius:4px;background:rgba(255,255,255,.17)}
-.phone .b.k{margin-top:auto;width:100%;height:2.2rem}
-.chart{display:flex;align-items:flex-end;gap:.45rem;height:8rem;margin-top:.5rem}
-.chart span{flex:1;height:var(--h);border-radius:6px 6px 0 0;background:linear-gradient(var(--aqua),var(--accent));transform-origin:bottom;animation:grow .85s var(--ease) both;animation-delay:calc(var(--d)*1ms)}
-@keyframes grow{from{transform:scaleY(0)}}
-.term{padding:1rem;font:.8rem/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;color:#cfcbff;min-height:11rem}
-.t{overflow:hidden;white-space:pre;width:0;animation:type .5s steps(var(--n)) both;animation-delay:calc(var(--d)*1ms)}
-@keyframes type{to{width:calc(var(--n)*1ch)}}
-.t.c{color:var(--aqua)}.t.ok{color:#4ADE80}
-
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin-top:.9rem}
-.tabs button{position:relative;padding:.7rem .4rem .8rem;background:none;border:0;color:var(--muted);font:600 .88rem "Hanken Grotesk",sans-serif;cursor:pointer;text-align:left;transition:color .3s}
-.tabs button::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--line)}
-.tabs button[aria-selected=true]{color:var(--ink)}
-.tabs i{position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--accent),var(--aqua));transform:scaleX(0);transform-origin:left}
-.tabs [aria-selected=true] i{transform:scaleX(1)}
-.tabs.play [aria-selected=true] i{animation:fill var(--T,5.2s) linear both}
-@keyframes fill{from{transform:scaleX(0)}}
-
-/* marquee */
-.mq{overflow:hidden;border-block:1px solid var(--line);padding:1.1rem 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.mq div{display:flex;width:max-content;animation:mq 34s linear infinite}
-.mq:hover div{animation-play-state:paused}
-.mq span{font:700 clamp(1.4rem,3vw,2rem) var(--display);letter-spacing:-.02em;color:var(--muted);padding:0 1.6rem;display:flex;align-items:center;gap:3.2rem;white-space:nowrap}
-.mq span::after{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* sections */
-section{padding:clamp(4rem,9vw,7rem) 0}
-h2{margin:0;font:800 clamp(2rem,4.4vw,3.3rem)/1.05 var(--display);letter-spacing:-.035em}
-.sub{margin:1rem 0 0;color:var(--muted);max-width:30rem}
-.head{margin-bottom:2.5rem}
-.bento{display:grid;gap:1rem;grid-template-columns:repeat(12,1fr)}
-.cd{position:relative;grid-column:span 12;padding:1.8rem;border:1px solid var(--line);border-radius:24px;background:var(--surf);overflow:hidden;transition:border-color .4s,transform .5s var(--ease)}
-.cd>*{position:relative}
-.cd::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(139,124,255,.25),transparent 60%);opacity:0;transition:opacity .4s}
-.cd:hover{border-color:rgba(139,124,255,.5);transform:translateY(-4px)}.cd:hover::before{opacity:1}
-@media(min-width:800px){.cd.w7{grid-column:span 7}.cd.w5{grid-column:span 5}}
-.ic{width:3rem;height:3rem;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(139,124,255,.35),rgba(79,227,245,.2));border:1px solid var(--line)}
-.ic svg{width:1.4rem;height:1.4rem;fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.cd h3{margin:1.4rem 0 0;font:700 1.5rem var(--display);letter-spacing:-.02em}
-.cd p{margin:.6rem 0 0;color:var(--muted);max-width:30rem}
-.tg{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.4rem 0 0;padding:0;list-style:none}
-.tg li{padding:.3rem .8rem;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted)}
-
-.split{display:grid;gap:2.5rem}
-@media(min-width:860px){.split{grid-template-columns:1fr 1.3fr;gap:5rem}.split .sticky{position:sticky;top:7rem;align-self:start}}
-.steps{--p:0;position:relative;list-style:none;margin:0;padding:0 0 0 2.6rem}
-.steps::before,.steps::after{content:"";position:absolute;left:.45rem;top:.6rem;bottom:1.5rem;width:2px;background:var(--line)}
-.steps::after{background:linear-gradient(var(--accent),var(--aqua));transform:scaleY(var(--p));transform-origin:top}
-.steps li{position:relative;padding-bottom:2.6rem;opacity:.4;transition:opacity .6s var(--ease)}
-.steps li.on{opacity:1}
-.steps li::before{content:"";position:absolute;left:-2.6rem;top:.45rem;width:.95rem;height:.95rem;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:all .5s var(--ease)}
-.steps li.on::before{background:var(--aqua);border-color:var(--aqua);box-shadow:0 0 0 6px rgba(79,227,245,.15)}
-.steps h3{margin:0;font:700 1.45rem var(--display);letter-spacing:-.02em}
-.steps p{margin:.4rem 0 0;color:var(--muted);max-width:26rem}
-
-.cta{text-align:center;padding-bottom:5rem}
-.cta h2{font-size:clamp(2.4rem,8vw,6.2rem);line-height:.98;max-width:12ch;margin:0 auto}
-.cta p{color:var(--muted);margin:1.4rem auto 0;max-width:28rem;font-size:1.1rem}
-.cta .acts{justify-content:center}
-footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.9rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
-footer a:hover{color:var(--ink)}
-
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
-.js .rv.on{opacity:1;transform:none}
-
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .w>span{transform:none}.fade,.js .rv{opacity:1;transform:none}.t{width:calc(var(--n)*1ch)}
-}
-</style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-46379W1K1M');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"AR · Website, Aplikasi Mobile & Sistem","description":"Jasa pembuatan website company profile, aplikasi mobile Android dan iOS, serta sistem dan dashboard untuk bisnis. Harga jelas mulai Rp 1,5 juta. Konsultasi tanpa kewajiban.","url":"https://ahmad-rizal-es.vercel.app/","telephone":"+6283155867906","areaServed":"ID","image":"https://ahmad-rizal-es.vercel.app/img/favicon.png"}</script>
 </head>
-
 <body>
-<div class="aurora" aria-hidden="true"><i></i><i></i></div>
-<div class="glow" id="glow" aria-hidden="true"></div>
-
-<header>
-  <div class="pill">
-    <a href="index.html" class="logo">Ahmad Rizal</a>
-    <nav aria-label="Main">
-      <a href="services.html">Services</a>
-      <a href="portfolio.html">Projects</a>
-      <a href="experience.html" class="opt">Experience</a>
-    </nav>
-    <a href="#contact" class="btn p s mag">Let’s talk</a>
-  </div>
-</header>
-
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="AR, beranda"><img src="img/logo-ar.png" alt="Logo AR" width="53" height="43"></a>
+  <button class="burger" aria-label="Buka menu" aria-expanded="false"><i></i></button>
+  <nav class="menu" aria-label="Menu utama">
+    <a class="l" href="index.html#layanan">Layanan</a>
+    <a class="l" href="services.html#harga">Harga</a>
+    <a class="l" href="index.html#proses">Cara kerja</a>
+    <a class="l" href="portfolio.html">Portofolio</a>
+    <a class="l" href="experience.html">Tentang</a>
+    <a class="btn gold sm" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chat WhatsApp</a>
+  </nav>
+</div></header>
 <main>
-  <div class="wrap hero">
-    <div>
-      <p class="me fade" style="--i:0;margin:0"><span class="av0">AR<img src="img/fot.jpeg" alt="Ahmad Rizal E.S" onerror="this.style.display='none'"></span><span class="dot"></span>Open for new projects</p>
-      <h1 aria-label="Websites, apps and backends built to move.">
-        <span class="w"><span style="--i:0">Websites,</span></span>
-        <span class="w"><span style="--i:1">apps</span></span>
-        <span class="w"><span style="--i:2">&amp;</span></span>
-        <span class="w"><span style="--i:3">backends</span></span>
-        <span class="w"><span style="--i:4">built</span></span>
-        <span class="w"><span style="--i:5">to</span></span>
-        <span class="w"><span style="--i:6">move.</span></span>
-      </h1>
-      <p class="lead fade" style="--i:1">I’m Ahmad Rizal, a developer who helps businesses launch company websites, mobile apps, and the systems behind them, from first sketch to live product.</p>
-      <div class="acts fade" style="--i:2">
-        <a href="#contact" class="btn p mag">Start a project</a>
-        <a href="portfolio.html" class="btn mag">See my work</a>
-      </div>
+<section class="hero dark"><div class="wrap">
+  <div>
+    <span class="pill"><b>✓</b>Konsultasi tanpa kewajiban</span>
+    <h1>Website, aplikasi mobile, dan <em>sistem</em> untuk bisnis Anda.</h1>
+    <p class="lead">Dari ide sampai rilis, kami bantu rancang, bangun, dan rawat produk digital Anda. Harga jelas di awal, mulai dari Rp 1,5 juta.</p>
+    <div class="cta-row">
+      <a class="btn gold" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chat WhatsApp</a>
+      <a class="btn line" href="services.html#harga">Lihat paket &amp; harga</a>
     </div>
-
-    <div class="fade" style="--i:3">
-      <div class="stage" id="stage" aria-live="off"></div>
-      <div class="tabs" id="tabs" role="tablist" aria-label="Preview of what I build">
-        <button role="tab" aria-selected="true">Website<i></i></button>
-        <button role="tab" aria-selected="false">Mobile app<i></i></button>
-        <button role="tab" aria-selected="false">Dashboard<i></i></button>
-        <button role="tab" aria-selected="false">API<i></i></button>
-      </div>
-    </div>
+    <ul class="points"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Harga jelas di awal</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bisa mulai kecil</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dukungan setelah rilis</li></ul>
   </div>
-
-  <div class="mq" aria-label="Technologies: Laravel, Golang, Vue.js, React, Flutter, MySQL, REST API, Tailwind CSS">
-    <div id="mq"></div>
+  <div class="collage" aria-hidden="true">
+    <i class="coin"></i>
+    <div class="frame f1"><div class="chrome"><i></i><i></i><i></i></div><img src="img/inventoris.PNG" alt="" width="1200" height="640"></div>
+    <div class="frame f2"><div class="chrome"><i></i><i></i><i></i></div><img src="img/booking.PNG" alt="" width="1200" height="640"></div>
+    <div class="frame f3"><img src="img/g-ujian-1.png" alt="" width="430" height="860"></div>
   </div>
+</div></section>
 
-  <section id="services">
-    <div class="wrap">
-      <div class="head rv"><h2>What I can build for you</h2><p class="sub">Pick one piece or the whole product. Everything is made to work together.</p></div>
-      <div class="bento">
-        <article class="cd w7 rv">
-          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></svg></span>
-          <h3>Company website</h3>
-          <p>A fast, polished site that introduces your business, earns trust, and is easy for your team to update.</p>
-          <ul class="tg"><li>Responsive</li><li>SEO-ready</li><li>Easy content updates</li></ul>
-        </article>
-        <article class="cd w5 rv" style="--i:1">
-          <span class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
-          <h3>Mobile app</h3>
-          <p>Android and iOS from one Flutter codebase, connected to your own backend.</p>
-          <ul class="tg"><li>Flutter</li><li>Android &amp; iOS</li></ul>
-        </article>
-        <article class="cd w5 rv">
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-7"/></svg></span>
-          <h3>Web app &amp; dashboard</h3>
-          <p>Admin panels, booking and ordering systems, and internal tools your team uses every day.</p>
-          <ul class="tg"><li>Laravel</li><li>Vue.js</li><li>React</li></ul>
-        </article>
-        <article class="cd w7 rv" style="--i:1">
-          <span class="ic"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12"/></svg></span>
-          <h3>API &amp; backend</h3>
-          <p>Clean, well-structured APIs and databases that stay stable as your users and features grow.</p>
-          <ul class="tg"><li>Laravel</li><li>Golang</li><li>MySQL</li><li>REST API</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
+<div class="strip"><div class="wrap">
+  <div><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8h7a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8"/></svg><span>Harga jelas di awal<small>Penawaran tertulis dulu</small></span></div>
+  <div><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg><span>Konsultasi gratis<small>Tanpa kewajiban</small></span></div>
+  <div><svg viewBox="0 0 24 24"><path d="M12 20V10M7 20v-5M17 20V4"/></svg><span>Mulai kecil, tumbuh<small>Fitur bisa ditambah</small></span></div>
+  <div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Dukungan setelah rilis<small>Perbaikan dan pengembangan</small></span></div>
+</div></div>
 
-  <section id="process">
-    <div class="wrap split">
-      <div class="sticky rv"><h2>How we work together</h2><p class="sub">Simple steps and clear communication from the first message to launch day.</p></div>
-      <ol class="steps" id="steps">
-        <li><h3>Talk</h3><p>We go over your goals, audience, and budget, then agree on a clear scope.</p></li>
-        <li><h3>Design</h3><p>You review the layout and flow before any code is written.</p></li>
-        <li><h3>Build</h3><p>I develop in small steps and share progress so nothing comes as a surprise.</p></li>
-        <li><h3>Launch &amp; support</h3><p>I deploy, test, and stay available for fixes and improvements.</p></li>
-      </ol>
-    </div>
-  </section>
+<section id="layanan"><div class="wrap">
+  <div class="head rv"><span class="eyebrow">Layanan</span><h2>Satu tempat untuk semua kebutuhan digital bisnis Anda.</h2><p class="lead">Pilih satu bagian atau seluruh produknya. Semua dibuat agar bisa bekerja bersama.</p></div>
+  <div class="grid4">
+    <a class="card rv" href="services.html#web"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></svg></span><h3>Website &amp; company profile</h3><p>Situs cepat dan rapi yang memperkenalkan bisnis Anda dan membangun kepercayaan. Isinya mudah Anda ubah sendiri.</p><span class="from">Mulai dari<b>Rp 1.500.000</b></span><span class="more">Lihat paket</span></a>
+    <a class="card rv" style="--i:1" href="services.html#mobile"><span class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/></svg></span><h3>Aplikasi mobile</h3><p>Satu aplikasi untuk Android dan iOS, terhubung ke sistem milik Anda sendiri.</p><span class="from">Mulai dari<b>Rp 8.000.000</b></span><span class="more">Lihat paket</span></a>
+    <a class="card rv" style="--i:2" href="services.html#webapp"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-7"/></svg></span><h3>Sistem &amp; dashboard</h3><p>Kasir, inventaris, pemesanan, dan panel admin untuk menggantikan spreadsheet dan catatan manual.</p><span class="from">Mulai dari<b>Rp 5.000.000</b></span><span class="more">Lihat paket</span></a>
+    <a class="card rv" style="--i:3" href="services.html#api"><span class="ico"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12"/></svg></span><h3>API &amp; backend</h3><p>Layanan data dan database yang rapi, tetap stabil saat pengguna dan fitur bertambah.</p><span class="from">Mulai dari<b>Rp 3.000.000</b></span><span class="more">Lihat paket</span></a>
+  </div>
+</div></section>
 
-  <section id="contact" class="cta">
-    <div class="wrap rv">
-      <h2>Let’s build something that moves.</h2>
-      <p>Tell me what you need. I’ll reply with ideas, a rough timeline, and next steps.</p>
-      <div class="acts">
-        <a href="https://www.linkedin.com/in/ahmad-rizal-a54890226/" target="_blank" rel="noopener" class="btn p mag">Message on LinkedIn</a>
-        <a href="https://github.com/rizalsy17" target="_blank" rel="noopener" class="btn mag">View GitHub</a>
-      </div>
+<section class="dark" id="video"><div class="wrap video">
+  <div class="rv">
+    <span class="eyebrow">Cara kerja kami</span>
+    <h2 style="margin-top:.9rem">Dari ide sampai rilis, dalam satu video.</h2>
+    <p class="lead" style="margin-top:1.2rem">Tonton alurnya dalam 36 detik: dari ide, rancangan, pembuatan, pengujian, sampai produk Anda meluncur. Nyalakan suara untuk narasinya.</p>
+    <ul class="chips"><li>Ide</li><li>Rancang</li><li>Bangun</li><li>Uji</li><li>Rilis</li><li>Contoh karya</li></ul>
+    <div class="cta-row"><a class="btn gold" href="#kontak">Mulai dari ide Anda</a></div>
+  </div>
+  <div class="player rv" style="--i:1"><video controls preload="metadata" playsinline poster="assets/media/promo-poster.jpg"><source src="assets/media/promo.mp4" type="video/mp4">Browser Anda tidak mendukung video.</video></div>
+</div></section>
+
+<section id="proses"><div class="wrap">
+  <div class="head rv"><span class="eyebrow">Cara kerja</span><h2>Lima langkah, tanpa kejutan.</h2><p class="lead">Komunikasi jelas dari pesan pertama sampai hari peluncuran.</p></div>
+  <ol class="steps">
+    <li class="rv"><h3>Ide</h3><p>Ceritakan tujuan, target pengguna, dan anggaran Anda lewat WhatsApp.</p></li>
+    <li class="rv" style="--i:1"><h3>Rancang</h3><p>Kita sepakati lingkup dan Anda melihat rancangan tampilan sebelum pembuatan dimulai.</p></li>
+    <li class="rv" style="--i:2"><h3>Bangun</h3><p>Dikerjakan bertahap dengan laporan kemajuan, jadi Anda selalu tahu posisinya.</p></li>
+    <li class="rv" style="--i:3"><h3>Uji</h3><p>Setiap fitur dicoba sampai stabil sebelum dirilis.</p></li>
+    <li class="rv" style="--i:4"><h3>Rilis</h3><p>Kami luncurkan dan tetap tersedia untuk perbaikan serta pengembangan.</p></li>
+  </ol>
+</div></section>
+
+<section id="harga" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap">
+  <div class="head rv"><span class="eyebrow">Paket &amp; harga</span><h2>Harga jelas sejak awal.</h2><p class="lead">Ini harga awal untuk proyek yang paling umum. Harga akhir menyesuaikan kebutuhan, jumlah fitur, dan waktu pengerjaan.</p></div>
+  <div class="tabs rv" id="tabs" role="tablist" aria-label="Pilih layanan"></div>
+  <p class="sdesc" id="sdesc"></p>
+  <div class="plans" id="plans"></div>
+  <p class="note">Harga di atas adalah harga mulai dari (dalam rupiah). Penawaran tertulis diberikan sebelum pekerjaan dimulai. <a href="services.html#harga" style="color:var(--blue);font-weight:700">Lihat detail lengkap →</a></p>
+</div></section>
+<section id="karya"><div class="wrap">
+  <div class="head rv"><span class="eyebrow">Portofolio</span><h2>Contoh proyek yang sudah kami kerjakan.</h2><p class="lead">Dari company profile sampai sistem inventaris dan pemesanan.</p></div>
+  <div class="bento"><article class="pcard night s7" tabindex="0" role="button" data-cat="web" data-open data-img="img/inventoris.PNG" data-title="Sistem Inventaris Stok" data-desc="Catat dan pantau stok barang, termasuk barang masuk dan keluar." data-chip="Sistem inventaris" data-tag="Tampilan proyek" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Sistem%20Inventaris%20Stok%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Sistem Inventaris Stok">
+  <span class="meta"><span class="cat">Sistem inventaris</span><h3>Sistem Inventaris Stok</h3><span class="ds">Catat dan pantau stok barang, termasuk barang masuk dan keluar.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/inventoris.PNG" alt="Tampilan proyek Sistem Inventaris Stok" loading="lazy"></span>
+  <span class="lbl">Tampilan proyek</span>
+</article><article class="pcard gold s5" tabindex="0" role="button" data-cat="web" data-open data-img="img/booking.PNG" data-title="Web Booking" data-desc="Pemesanan layanan secara online, dari memilih paket sampai konfirmasi." data-chip="Pemesanan online" data-tag="Tampilan proyek" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Web%20Booking%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Web Booking">
+  <span class="meta"><span class="cat">Pemesanan online</span><h3>Web Booking</h3><span class="ds">Pemesanan layanan secara online, dari memilih paket sampai konfirmasi.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/booking.PNG" alt="Tampilan proyek Web Booking" loading="lazy"></span>
+  <span class="lbl">Tampilan proyek</span>
+</article><article class="pcard sky s5" tabindex="0" role="button" data-cat="web" data-open data-img="img/company_profile.PNG" data-title="Website Company Profile" data-desc="Memperkenalkan profil, layanan, dan informasi perusahaan." data-chip="Company profile" data-tag="Tampilan proyek" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Website%20Company%20Profile%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Website Company Profile">
+  <span class="meta"><span class="cat">Company profile</span><h3>Website Company Profile</h3><span class="ds">Memperkenalkan profil, layanan, dan informasi perusahaan.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/company_profile.PNG" alt="Tampilan proyek Website Company Profile" loading="lazy"></span>
+  <span class="lbl">Tampilan proyek</span>
+</article><article class="pcard royal s7" tabindex="0" role="button" data-cat="web" data-open data-img="img/g-pos.jpg" data-title="Aplikasi POS" data-desc="Kasir (Point of Sale) untuk mencatat dan mengelola transaksi penjualan." data-chip="Sistem kasir" data-tag="Gambaran tampilan" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Aplikasi%20POS%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Aplikasi POS">
+  <span class="meta"><span class="cat">Sistem kasir</span><h3>Aplikasi POS</h3><span class="ds">Kasir (Point of Sale) untuk mencatat dan mengelola transaksi penjualan.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/g-pos.jpg" alt="Gambaran tampilan Aplikasi POS" loading="lazy"></span>
+  <span class="lbl">Gambaran tampilan</span>
+</article></div>
+  <div class="cta-row" style="margin-top:2rem"><a class="btn navy" href="portfolio.html">Lihat semua portofolio</a></div>
+</div></section>
+
+<section style="background:#fff;border-block:1px solid var(--line)"><div class="wrap why">
+  <div class="rv"><span class="eyebrow">Kenapa memilih kami</span><h2 style="margin-top:.9rem">Dibuat untuk bisnis, bukan sekadar tampil bagus.</h2><p class="lead" style="margin-top:1.2rem">Kami membantu dari ide sampai produk berjalan, dengan komunikasi yang jelas dan harga yang bisa Anda rencanakan.</p></div>
+  <ul>
+    <li class="rv"><span>1</span><div><h3>Satu pintu untuk semuanya</h3><p>Website, aplikasi mobile, sistem, dan API ditangani bersama agar saling cocok.</p></div></li>
+    <li class="rv" style="--i:1"><span>2</span><div><h3>Harga dan lingkup jelas</h3><p>Penawaran tertulis di awal. Pekerjaan dimulai hanya setelah Anda setuju.</p></div></li>
+    <li class="rv" style="--i:2"><span>3</span><div><h3>Mulai kecil, tumbuh bertahap</h3><p>Tidak perlu membangun semuanya sekaligus. Tambah fitur saat bisnis siap.</p></div></li>
+    <li class="rv" style="--i:3"><span>4</span><div><h3>Ada yang menemani setelah rilis</h3><p>Perbaikan dan pengembangan tetap bisa dibicarakan kapan saja.</p></div></li>
+  </ul>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="head c rv"><span class="eyebrow">Pertanyaan umum</span><h2>Sebelum Anda mulai.</h2></div>
+  <div class="faq"><details class="rv"><summary>Bagaimana harga akhir ditentukan?</summary><p>Kita sepakati dulu lingkupnya: jumlah halaman atau layar, fitur, dan integrasi. Anda menerima penawaran tertulis sebelum pekerjaan dimulai, jadi tidak ada biaya kejutan.</p></details>
+<details class="rv"><summary>Berapa lama pengerjaannya?</summary><p>Tergantung ukuran proyek. Website sederhana jauh lebih cepat daripada aplikasi dengan sistem sendiri. Perkiraan waktu kami berikan bersamaan dengan penawaran.</p></details>
+<details class="rv"><summary>Boleh mulai kecil dulu, fitur ditambah nanti?</summary><p>Boleh. Produk dibuat agar halaman, fitur, atau aplikasi bisa ditambah kemudian tanpa membangun ulang dari nol.</p></details>
+<details class="rv"><summary>Apakah ada dukungan setelah rilis?</summary><p>Ada. Kami tetap tersedia untuk perbaikan dan pengembangan setelah rilis. Detailnya kita sepakati saat membahas proyek.</p></details>
+<details class="rv"><summary>Saya belum tahu butuh apa. Bagaimana?</summary><p>Tidak masalah. Ceritakan tujuan bisnis Anda lewat WhatsApp. Kami bantu pilih layanan dan paket yang pas, tanpa kewajiban.</p></details>
+<details class="rv"><summary>Apakah desain dan hosting sudah termasuk?</summary><p>Desain tampilan termasuk di tiap paket. Untuk domain dan hosting, kami bantu pengaturannya. Biaya domain dan hosting dibayar sesuai penyedia yang Anda pilih.</p></details></div>
+</div></section>
+
+<section id="kontak" class="dark"><div class="wrap contact">
+  <div class="rv">
+    <span class="eyebrow">Konsultasi</span>
+    <h2 style="margin-top:.9rem">Ceritakan ide Anda. Kami bantu wujudkan.</h2>
+    <p class="lead" style="margin-top:1.2rem">Isi formulir singkat. Pesan Anda langsung terbuka di WhatsApp, lalu kami balas dengan saran paket, perkiraan waktu, dan langkah berikutnya.</p>
+    <a class="big-wa" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span><small>Atau langsung chat</small><b>0831 5586 7906</b></span></a>
+    <div class="guarantee"><span>✓ Tanpa kewajiban</span><span>✓ Penawaran tertulis dulu</span><span>✓ Kerja dimulai saat Anda setuju</span></div>
+  </div>
+  <form class="form rv" id="form" novalidate>
+    <label>Nama Anda<input id="nama" name="nama" autocomplete="name" placeholder="Nama lengkap"></label>
+    <div class="two">
+      <label>Layanan<select id="svc"></select></label>
+      <label>Paket<select id="pkg"></select></label>
     </div>
-  </section>
+    <label>Tentang proyek Anda<textarea id="pesan" placeholder="Apa yang ingin dibuat dan untuk siapa? (boleh singkat)"></textarea></label>
+    <button class="btn gold" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Kirim lewat WhatsApp</button>
+    <p class="status" id="status" role="status"></p>
+  </form>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>&copy; <span id="year">2026</span> Ahmad Rizal E.S</span>
-    <span><a href="portfolio.html">Projects</a> &nbsp;&nbsp; <a href="experience.html">Experience</a></span>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><img src="img/logo-ar-putih.png" alt="Logo AR" width="59" height="48"><p style="margin-top:1rem;max-width:20rem;font-size:.94rem">Website, aplikasi mobile, dan sistem untuk bisnis Anda. Dari ide sampai rilis.</p></div>
+    <div><h4>Layanan</h4><ul><li><a href="services.html#web">Website &amp; company profile</a></li><li><a href="services.html#mobile">Aplikasi mobile</a></li><li><a href="services.html#webapp">Sistem &amp; dashboard</a></li><li><a href="services.html#api">API &amp; backend</a></li></ul></div>
+    <div><h4>Halaman</h4><ul><li><a href="services.html#harga">Harga</a></li><li><a href="portfolio.html">Portofolio</a></li><li><a href="experience.html">Tentang</a></li><li><a href="index.html#faq">Pertanyaan umum</a></li></ul></div>
+    <div><h4>Hubungi</h4><ul><li><a href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener">WhatsApp 0831 5586 7906</a></li><li><a href="https://www.linkedin.com/in/ahmad-rizal-a54890226/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/rizalsy17" target="_blank" rel="noopener">GitHub</a></li></ul></div>
   </div>
-</footer>
-
-<script>
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const fine=matchMedia('(pointer:fine)').matches,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-$('#year').textContent=new Date().getFullYear();
-
-/* marquee */
-const tech=['Laravel','Golang','Vue.js','React','Flutter','MySQL','REST API','Tailwind CSS','Design System'];
-const row=tech.map(t=>`<span>${t}</span>`).join('');
-$('#mq').innerHTML=row+row;
-
-/* live build stage */
-const bars=(a)=>a.map((h,i)=>`<span style="--h:${h}%;--d:${300+i*80}"></span>`).join('');
-const chrome=(t)=>`<div class="bar"><i></i><i></i><i></i><span>${t}</span></div>`;
-const api=['$ curl /api/orders/128','{','  "status": "paid",','  "total": 249000,','  "items": 3','}','200 OK'];
-const scenes=[
-`<div class="win">${chrome('yourcompany.com')}<div class="pg">
-  <div class="nv"><span class="b a" style="--d:0;width:2rem;height:.8rem"></span><span class="b" style="--d:60;width:3rem"></span><span class="b" style="--d:100;width:3rem"></span></div>
-  <div class="b h" style="--d:200;width:72%"></div><div class="b h" style="--d:280;width:48%"></div>
-  <div class="b" style="--d:360;width:80%"></div><div class="b" style="--d:420;width:60%"></div>
-  <div class="b a k" style="--d:520"></div>
-  <div class="g3">${[0,1,2].map(i=>`<div class="b c" style="--d:${620+i*90}"></div>`).join('')}</div></div></div>`,
-`<div class="phone"><div class="b a" style="--d:0;height:1.2rem;width:55%"></div>
-  ${[0,1,2,3].map(i=>`<div class="it" style="--d:${150+i*120}"><u></u><s><i style="width:${85-i*12}%"></i><i style="width:45%"></i></s></div>`).join('')}
-  <div class="b a k" style="--d:700"></div></div>`,
-`<div class="win">${chrome('dashboard')}<div class="pg">
-  <div class="g3">${[0,1,2].map(i=>`<div class="b c" style="--d:${i*90};height:3.2rem"></div>`).join('')}</div>
-  <div class="chart">${bars([40,65,50,80,60,92,74])}</div></div></div>`,
-`<div class="win">${chrome('api.yourcompany.com')}<div class="term">${api.map((l,i)=>`<div class="t ${i==0?'c':i==6?'ok':''}" style="--n:${l.length};--d:${i*420}">${l}</div>`).join('')}</div></div>`
-];
-const stage=$('#stage'),tabs=$('#tabs'),tb=$$('button',tabs);
-let cur=-1,timer,visible=true;
-const T=5200;tabs.style.setProperty('--T',T+'ms');
-function show(i){
-  if(i===cur)return;cur=i;
-  stage.innerHTML=`<div class="scene">${scenes[i]}</div>`;
-  tb.forEach((b,k)=>b.setAttribute('aria-selected',k===i));
-  queue();
-}
-function queue(){clearTimeout(timer);if(reduce||!visible)return;tabs.classList.add('play');timer=setTimeout(()=>show((cur+1)%scenes.length),T);}
-tb.forEach((b,i)=>b.addEventListener('click',()=>{if(i===cur){return}show(i)}));
-new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(visible){tabs.classList.add('play');queue()}else{clearTimeout(timer);tabs.classList.remove('play')}}).observe(stage);
-show(0);
-
-/* cursor glow */
-if(fine&&!reduce){
-  const g=$('#glow');let x=innerWidth/2,y=200,tx=x,ty=y;
-  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY},{passive:true});
-  (function f(){x+=(tx-x)*.08;y+=(ty-y)*.08;g.style.transform=`translate3d(${x}px,${y}px,0)`;requestAnimationFrame(f)})();
-}else $('#glow').style.display='none';
-
-/* magnetic buttons */
-if(fine&&!reduce)$$('.mag').forEach(el=>{
-  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`});
-  el.addEventListener('pointerleave',()=>{el.style.transform=''});
-});
-
-/* spotlight cards */
-$$('.cd').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
-
-/* reveal on scroll */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
-$$('.rv').forEach(el=>io.observe(el));
-
-/* scroll-linked process line */
-const steps=$('#steps'),li=$$('li',steps);
-function prog(){
-  const r=steps.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));
-  steps.style.setProperty('--p',p.toFixed(3));
-  li.forEach((n,i)=>n.classList.toggle('on',p>=i/li.length+.02));
-}
-addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
-</script>
+  <div class="copy"><span>&copy; <span class="yr">2026</span> AR. Semua hak dilindungi.</span><span>Konsultasi tanpa kewajiban</span></div>
+</div></footer>
+<dialog id="dlg" aria-label="Detail"><button class="dx" type="button" aria-label="Tutup">&times;</button><div class="dd"></div></dialog>
+<a class="fab" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat WhatsApp</span></a>
+<script src="assets/js/site.js"></script>
 </body>
 </html>

@@ -1,272 +1,98 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Proyek-proyek Ahmad Rizal E.S: aplikasi POS, sistem inventaris stok, sistem informasi desa, web booking, company profile, analisis sentimen, dan aplikasi mobile kampus.">
-<meta name="theme-color" content="#0C0A24">
-<title>Projects | Ahmad Rizal E.S</title>
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0C0A24;--surf:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);
-  --ink:#F3F1FF;--muted:#A7A3C9;--accent:#8B7CFF;--aqua:#4FE3F5;--pink:#F472B6;
-  --ease:cubic-bezier(.22,.8,.24,1);
-  --display:"Bricolage Grotesque","Hanken Grotesk",system-ui,sans-serif;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-::selection{background:var(--accent);color:#0C0A24}
-:focus-visible{outline:2px solid var(--aqua);outline-offset:4px;border-radius:8px}
-.wrap{max-width:70rem;margin:0 auto;padding:0 1.5rem}
-main{position:relative;z-index:1}
-
-.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 22s ease-in-out infinite alternate}
-.aurora i:nth-child(1){width:40rem;height:40rem;left:-12rem;top:-14rem;background:#4B3BE0}
-.aurora i:nth-child(2){width:32rem;height:32rem;right:-10rem;top:24rem;background:#0E8FA8;animation-duration:28s;opacity:.3}
-@keyframes drift{to{transform:translate3d(6rem,5rem,0) scale(1.15)}}
-.glow{position:fixed;left:0;top:0;width:32rem;height:32rem;margin:-16rem 0 0 -16rem;border-radius:50%;background:radial-gradient(closest-side,rgba(139,124,255,.2),transparent);pointer-events:none;z-index:0;will-change:transform}
-
-header{position:fixed;top:max(.75rem,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:20;width:max-content;max-width:calc(100% - 1.5rem)}
-.pill{display:flex;align-items:center;gap:1.5rem;padding:.45rem .5rem .45rem 1.3rem;border:1px solid var(--line);border-radius:999px;background:rgba(18,14,52,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.logo{font:700 1rem var(--display);letter-spacing:-.01em}
-.pill nav{display:flex;gap:1.4rem;font-size:.92rem;color:var(--muted)}
-.pill nav a{transition:color .3s}.pill nav a:hover,.pill nav a[aria-current]{color:var(--ink)}
-@media(max-width:640px){.pill nav .opt{display:none}.pill,.pill nav{gap:1rem}}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer;font-family:inherit;transition:transform .35s var(--ease),border-color .3s;will-change:transform}
-.btn:hover{border-color:rgba(255,255,255,.4)}
-.btn.p{background:linear-gradient(120deg,var(--accent),#6AA8FF);color:#0C0A24;border-color:transparent}
-.btn.s{padding:.55rem 1.1rem;font-size:.88rem}
-
-.top{padding:clamp(7.5rem,14vw,10rem) 0 2rem}
-h1{margin:0;font:800 clamp(2.8rem,8vw,6rem)/1 var(--display);letter-spacing:-.04em}
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
-.w>span{display:inline-block;transform:translateY(112%);animation:up .95s var(--ease) forwards;animation-delay:calc(var(--i)*80ms + 100ms)}
-@keyframes up{to{transform:none}}
-.lead{margin:1.4rem 0 0;max-width:34rem;color:var(--muted);font-size:1.12rem}
-.fade{opacity:0;animation:fade .9s var(--ease) forwards;animation-delay:calc(var(--i)*90ms + 500ms)}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-
-.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:2.2rem 0 0}
-.filters button{padding:.55rem 1.2rem;border-radius:999px;border:1px solid var(--line);background:var(--surf);color:var(--muted);font:600 .9rem "Hanken Grotesk",sans-serif;cursor:pointer;transition:all .35s var(--ease)}
-.filters button:hover{color:var(--ink);border-color:rgba(255,255,255,.35)}
-.filters button[aria-pressed=true]{background:linear-gradient(120deg,var(--accent),#6AA8FF);color:#0C0A24;border-color:transparent}
-
-.grid{display:grid;gap:1.25rem;grid-template-columns:1fr;padding:2rem 0 4rem}
-@media(min-width:800px){.grid{grid-template-columns:1fr 1fr;gap:1.5rem}}
-.cd{position:relative;padding:1rem 1rem 1.7rem;border:1px solid var(--line);border-radius:28px;background:var(--surf);overflow:hidden;transition:border-color .4s,transform .5s var(--ease)}
-.cd.off{display:none}
-.cd.show{animation:fade .7s var(--ease) both}
-.cd>*{position:relative}
-.cd::before{content:"";position:absolute;inset:0;background:radial-gradient(460px circle at var(--mx,50%) var(--my,0%),rgba(139,124,255,.25),transparent 60%);opacity:0;transition:opacity .4s}
-.cd:hover{border-color:rgba(139,124,255,.5);transform:translateY(-4px)}.cd:hover::before{opacity:1}
-.txt{padding:1.4rem .7rem 0}
-.chip{display:inline-block;padding:.25rem .85rem;border-radius:999px;border:1px solid var(--line);font-size:.82rem;font-weight:600;color:var(--aqua);background:rgba(79,227,245,.08)}
-.cd h2{margin:.9rem 0 0;font:700 1.55rem/1.15 var(--display);letter-spacing:-.025em}
-.cd p{margin:.6rem 0 0;color:var(--muted)}
-.cd .pv{display:flex;align-items:center;gap:.5rem;margin-top:1.1rem;font-size:.85rem;color:var(--muted);opacity:.8}
-.pv svg{width:.9rem;height:.9rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-/* visual panels */
-.vis{position:relative;aspect-ratio:16/10;border-radius:20px;border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;background:linear-gradient(160deg,rgba(139,124,255,.22),rgba(79,227,245,.06)),#100D33}
-.vis.photo{aspect-ratio:auto;display:block}
-.vis.photo .snap{display:block;height:auto}
-.vis.photo .snap img{display:block;width:100%;height:auto;object-fit:initial}
-.vis::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/32px 32px;opacity:.3;mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
-.vis>*{position:relative}
-.vis>*{transition:transform .7s var(--ease)}
-.cd:hover .vis>*{transform:scale(1.05)}
-.snap{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;height:100%;scrollbar-width:none}.snap::-webkit-scrollbar{display:none}
-.snap img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;object-position:top center;scroll-snap-align:start;background:#100D33}
-.b{display:block;height:.7rem;border-radius:8px;background:rgba(255,255,255,.14);animation:pop .7s var(--ease) both;animation-delay:calc(var(--d)*1ms)}
-.b.a{background:linear-gradient(90deg,var(--accent),var(--aqua))}
-@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.94)}}
-.pn,.win{background:#14113A;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px -20px #000b}
-.pn{width:72%;padding:1rem;display:grid;gap:.65rem}
-.win{width:72%;overflow:hidden}
-.bar{display:flex;gap:5px;padding:.55rem .8rem;border-bottom:1px solid var(--line)}.bar i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.22)}
-.pg{padding:.9rem;display:grid;gap:.5rem}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
-.row{display:flex;gap:.6rem;align-items:center}
-.sq{flex:none;width:1.6rem;height:1.6rem;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--aqua))}
-.ln{flex:1;display:grid;gap:.3rem}.ln i{display:block;height:.4rem;border-radius:4px;background:rgba(255,255,255,.17)}
-.lv{flex:none;height:.45rem;border-radius:4px;background:var(--aqua)}.lv.low{background:var(--pink)}
-.pos{display:flex;gap:.7rem;width:76%}
-.pos .g{flex:1.5;display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}
-.pos .g .b{height:3rem;border-radius:12px;display:grid;place-items:center}
-.pos .g .b::after{content:"";width:1.3rem;height:1.3rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--aqua))}
-.pos .pn{flex:1;width:auto;align-content:start}
-.donut{width:5.2rem;height:5.2rem;border-radius:50%;background:conic-gradient(var(--accent) 0 40%,var(--aqua) 0 72%,var(--pink) 0 100%);-webkit-mask:radial-gradient(farthest-side,transparent 60%,#000 61%);mask:radial-gradient(farthest-side,transparent 60%,#000 61%);animation:pop .8s var(--ease) both}
-.vl{display:flex;gap:1rem;align-items:center}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:.4rem}
-.cal span{aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12);animation:pop .5s var(--ease) both;animation-delay:calc(var(--d)*1ms)}
-.cal .hi{background:linear-gradient(135deg,var(--pink),var(--accent));box-shadow:0 0 0 5px rgba(244,114,182,.2)}
-.face{flex:none;width:1.7rem;height:1.7rem;border-radius:50%}
-.chart{display:flex;align-items:flex-end;gap:.4rem;height:4.6rem}
-.chart span{flex:1;height:var(--h);border-radius:5px 5px 0 0;transform-origin:bottom;animation:grow .8s var(--ease) both;animation-delay:calc(var(--d)*1ms)}
-@keyframes grow{from{transform:scaleY(0)}}
-.phone{width:7.2rem;aspect-ratio:9/17;border-radius:22px;border:2px solid rgba(255,255,255,.28);background:#14113A;padding:.8rem .65rem;display:flex;flex-direction:column;gap:.55rem;animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-6px)}}
-.phone .b.a:last-child{margin-top:auto;height:1.7rem}
-
-.cta{text-align:center;padding:2rem 0 6rem}
-.cta h2{margin:0 auto;max-width:14ch;font:800 clamp(2.2rem,6.5vw,4.6rem)/1 var(--display);letter-spacing:-.035em}
-.cta p{color:var(--muted);margin:1.2rem auto 0;max-width:28rem}
-.cta .btn{margin-top:2rem}
-footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:1.8rem 0 2.5rem;color:var(--muted);font-size:.9rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
-footer a:hover{color:var(--ink)}
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .w>span{transform:none}.fade,.js .rv{opacity:1;transform:none}
-}
-</style>
+<title>Portofolio Website, Aplikasi Mobile & Sistem | AR</title>
+<meta name="description" content="Contoh proyek: aplikasi kasir (POS), sistem inventaris, sistem informasi desa, web booking, company profile, analisis sentimen, dan aplikasi mobile kampus.">
+<meta name="theme-color" content="#0A2A5E">
+<link rel="canonical" href="https://ahmad-rizal-es.vercel.app/portfolio.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Portofolio Website, Aplikasi Mobile & Sistem | AR"><meta property="og:description" content="Contoh proyek: aplikasi kasir (POS), sistem inventaris, sistem informasi desa, web booking, company profile, analisis sentimen, dan aplikasi mobile kampus.">
+<meta property="og:image" content="https://ahmad-rizal-es.vercel.app/assets/media/promo-poster.jpg">
+<link rel="icon" href="favicon.ico" sizes="64x64"><link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-46379W1K1M"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-46379W1K1M');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"AR · Website, Aplikasi Mobile & Sistem","description":"Contoh proyek: aplikasi kasir (POS), sistem inventaris, sistem informasi desa, web booking, company profile, analisis sentimen, dan aplikasi mobile kampus.","url":"https://ahmad-rizal-es.vercel.app/","telephone":"+6283155867906","areaServed":"ID","image":"https://ahmad-rizal-es.vercel.app/img/favicon.png"}</script>
 </head>
-
 <body>
-<div class="aurora" aria-hidden="true"><i></i><i></i></div>
-<div class="glow" id="glow" aria-hidden="true"></div>
-
-<header>
-  <div class="pill">
-    <a href="index.html" class="logo">Ahmad Rizal</a>
-    <nav aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="portfolio.html" aria-current="page">Projects</a>
-      <a href="experience.html" class="opt">Experience</a>
-    </nav>
-    <a href="services.html#consult" class="btn p s mag">Let’s talk</a>
-  </div>
-</header>
-
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="AR, beranda"><img src="img/logo-ar.png" alt="Logo AR" width="53" height="43"></a>
+  <button class="burger" aria-label="Buka menu" aria-expanded="false"><i></i></button>
+  <nav class="menu" aria-label="Menu utama">
+    <a class="l" href="index.html#layanan">Layanan</a>
+    <a class="l" href="services.html#harga">Harga</a>
+    <a class="l" href="index.html#proses">Cara kerja</a>
+    <a class="l" href="portfolio.html" aria-current="page">Portofolio</a>
+    <a class="l" href="experience.html">Tentang</a>
+    <a class="btn gold sm" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chat WhatsApp</a>
+  </nav>
+</div></header>
 <main>
-  <div class="wrap">
-    <div class="top">
-      <h1 aria-label="My projects">
-        <span class="w"><span style="--i:0">My</span></span>
-        <span class="w"><span style="--i:1">projects</span></span>
-      </h1>
-      <p class="lead fade" style="--i:0">Web, mobile, and data projects I’ve built, from point-of-sale systems to sentiment analysis.</p>
-      <div class="filters fade" style="--i:1" id="filters" role="group" aria-label="Filter projects">
-        <button aria-pressed="true" data-f="all">All</button>
-        <button aria-pressed="false" data-f="web">Web</button>
-        <button aria-pressed="false" data-f="mobile">Mobile</button>
-        <button aria-pressed="false" data-f="data">Data</button>
-      </div>
-    </div>
-    <section class="grid" id="projects" aria-live="polite"></section>
-
-    <div class="cta rv">
-      <h2>Want something like this for your business?</h2>
-      <p>Tell me what you need and I’ll reply with ideas and next steps.</p>
-      <a href="index.html#contact" class="btn p mag">Start a project</a>
-    </div>
-  </div>
+<section class="ph dark"><div class="wrap"><span class="eyebrow">Portofolio</span><h1>Proyek web, mobile, dan data yang sudah dikerjakan.</h1><p class="lead">Dari sistem kasir sampai analisis sentimen. Kami akan membuatkan yang sama untuk bisnis Anda.</p></div></section>
+<section><div class="wrap">
+  <div class="filters" id="filters"><button data-f="all" aria-pressed="true">Semua</button><button data-f="web" aria-pressed="false">Web &amp; sistem</button><button data-f="mobile" aria-pressed="false">Mobile</button><button data-f="data" aria-pressed="false">Data</button></div>
+  <div class="bento"><article class="pcard night s7" tabindex="0" role="button" data-cat="web" data-open data-img="img/inventoris.PNG" data-title="Sistem Inventaris Stok" data-desc="Catat dan pantau stok barang, termasuk barang masuk dan keluar." data-chip="Sistem inventaris" data-tag="Tampilan proyek" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Sistem%20Inventaris%20Stok%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Sistem Inventaris Stok">
+  <span class="meta"><span class="cat">Sistem inventaris</span><h3>Sistem Inventaris Stok</h3><span class="ds">Catat dan pantau stok barang, termasuk barang masuk dan keluar.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/inventoris.PNG" alt="Tampilan proyek Sistem Inventaris Stok" loading="lazy"></span>
+  <span class="lbl">Tampilan proyek</span>
+</article>
+  <article class="pcard gold s5" tabindex="0" role="button" data-cat="web" data-open data-img="img/booking.PNG" data-title="Web Booking" data-desc="Pemesanan layanan secara online, dari memilih paket sampai konfirmasi." data-chip="Pemesanan online" data-tag="Tampilan proyek" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Web%20Booking%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Web Booking">
+  <span class="meta"><span class="cat">Pemesanan online</span><h3>Web Booking</h3><span class="ds">Pemesanan layanan secara online, dari memilih paket sampai konfirmasi.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/booking.PNG" alt="Tampilan proyek Web Booking" loading="lazy"></span>
+  <span class="lbl">Tampilan proyek</span>
+</article>
+  <article class="pcard royal s4" tabindex="0" role="button" data-cat="web" data-open data-img="img/g-pos.jpg" data-title="Aplikasi POS" data-desc="Kasir (Point of Sale) untuk mencatat dan mengelola transaksi penjualan." data-chip="Sistem kasir" data-tag="Gambaran tampilan" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Aplikasi%20POS%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Aplikasi POS">
+  <span class="meta"><span class="cat">Sistem kasir</span><h3>Aplikasi POS</h3><span class="ds">Kasir (Point of Sale) untuk mencatat dan mengelola transaksi penjualan.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/g-pos.jpg" alt="Gambaran tampilan Aplikasi POS" loading="lazy"></span>
+  <span class="lbl">Gambaran tampilan</span>
+</article>
+  <article class="pcard sky s4" tabindex="0" role="button" data-cat="web" data-open data-img="img/company_profile.PNG" data-title="Website Company Profile" data-desc="Memperkenalkan profil, layanan, dan informasi perusahaan." data-chip="Company profile" data-tag="Tampilan proyek" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Website%20Company%20Profile%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Website Company Profile">
+  <span class="meta"><span class="cat">Company profile</span><h3>Website Company Profile</h3><span class="ds">Memperkenalkan profil, layanan, dan informasi perusahaan.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/company_profile.PNG" alt="Tampilan proyek Website Company Profile" loading="lazy"></span>
+  <span class="lbl">Tampilan proyek</span>
+</article>
+  <article class="pcard night s4" tabindex="0" role="button" data-cat="web" data-open data-img="img/g-desa.jpg" data-title="Sistem Informasi Desa" data-desc="Pengelolaan data dan pelayanan kepada masyarakat desa." data-chip="Sistem informasi" data-tag="Gambaran tampilan" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Sistem%20Informasi%20Desa%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Sistem Informasi Desa">
+  <span class="meta"><span class="cat">Sistem informasi</span><h3>Sistem Informasi Desa</h3><span class="ds">Pengelolaan data dan pelayanan kepada masyarakat desa.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/g-desa.jpg" alt="Gambaran tampilan Sistem Informasi Desa" loading="lazy"></span>
+  <span class="lbl">Gambaran tampilan</span>
+</article>
+  <article class="pcard gold s6" tabindex="0" role="button" data-cat="data" data-open data-img="img/g-sentimen.jpg" data-title="Analisis Sentimen Performa Dosen" data-desc="Menilai performa dosen berdasarkan umpan balik yang diberikan." data-chip="Analisis data" data-tag="Gambaran tampilan" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Analisis%20Sentimen%20Performa%20Dosen%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Analisis Sentimen Performa Dosen">
+  <span class="meta"><span class="cat">Analisis data</span><h3>Analisis Sentimen Performa Dosen</h3><span class="ds">Menilai performa dosen berdasarkan umpan balik yang diberikan.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="dev"><span class="chrome"><i></i><i></i><i></i><span></span></span><img src="img/g-sentimen.jpg" alt="Gambaran tampilan Analisis Sentimen Performa Dosen" loading="lazy"></span>
+  <span class="lbl">Gambaran tampilan</span>
+</article>
+  <article class="pcard royal s6 tall" tabindex="0" role="button" data-cat="mobile" data-open data-img="img/g-ujian-2.png" data-title="Aplikasi Mobile Ujian &amp; Fasilitas Kampus" data-desc="Aplikasi mobile untuk kebutuhan ujian dan fasilitas di lingkungan kampus." data-chip="Aplikasi mobile" data-tag="Gambaran tampilan" data-wa="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20proyek%20Aplikasi%20Mobile%20Ujian%20%26%20Fasilitas%20Kampus%20dan%20mau%20konsultasi%20untuk%20yang%20serupa." aria-label="Lihat detail Aplikasi Mobile Ujian &amp; Fasilitas Kampus">
+  <span class="meta"><span class="cat">Aplikasi mobile</span><h3>Aplikasi Mobile Ujian &amp; Fasilitas Kampus</h3><span class="ds">Aplikasi mobile untuk kebutuhan ujian dan fasilitas di lingkungan kampus.</span></span>
+  <span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+  <span class="phs"><img src="img/g-ujian-1.png" alt="" loading="lazy"><img src="img/g-ujian-2.png" alt="" loading="lazy"></span>
+  <span class="lbl">Gambaran tampilan</span>
+</article></div>
+  <p class="note">"Tampilan proyek" adalah tangkapan layar proyek. "Gambaran tampilan" adalah ilustrasi untuk proyek privat dengan data contoh, bukan data klien.</p>
+</div></section>
+<section class="dark"><div class="wrap" style="text-align:center;display:grid;gap:1.4rem;justify-items:center"><h2 style="max-width:18ch">Mau yang seperti ini untuk bisnis Anda?</h2><p class="lead">Ceritakan kebutuhan Anda. Kami balas dengan saran, perkiraan waktu, dan langkah berikutnya.</p><div class="cta-row"><a class="btn gold" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20lihat%20portofolionya%20dan%20mau%20konsultasi." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chat WhatsApp</a><a class="btn line" href="services.html#harga">Lihat paket &amp; harga</a></div></div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>&copy; <span id="year">2026</span> Ahmad Rizal E.S</span>
-    <span><a href="index.html">Home</a> &nbsp;&nbsp; <a href="experience.html">Experience</a></span>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><img src="img/logo-ar-putih.png" alt="Logo AR" width="59" height="48"><p style="margin-top:1rem;max-width:20rem;font-size:.94rem">Website, aplikasi mobile, dan sistem untuk bisnis Anda. Dari ide sampai rilis.</p></div>
+    <div><h4>Layanan</h4><ul><li><a href="services.html#web">Website &amp; company profile</a></li><li><a href="services.html#mobile">Aplikasi mobile</a></li><li><a href="services.html#webapp">Sistem &amp; dashboard</a></li><li><a href="services.html#api">API &amp; backend</a></li></ul></div>
+    <div><h4>Halaman</h4><ul><li><a href="services.html#harga">Harga</a></li><li><a href="portfolio.html">Portofolio</a></li><li><a href="experience.html">Tentang</a></li><li><a href="index.html#faq">Pertanyaan umum</a></li></ul></div>
+    <div><h4>Hubungi</h4><ul><li><a href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener">WhatsApp 0831 5586 7906</a></li><li><a href="https://www.linkedin.com/in/ahmad-rizal-a54890226/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/rizalsy17" target="_blank" rel="noopener">GitHub</a></li></ul></div>
   </div>
-</footer>
-
-<script>
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const fine=matchMedia('(pointer:fine)').matches,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-$('#year').textContent=new Date().getFullYear();
-
-/* Tambah proyek baru lewat data ini. Kalau sudah ada screenshot asli, isi
-   images: ['img/pos-1.png','img/pos-2.png'] dan ilustrasi diganti slider gambar. */
-const projects=[
-  {cat:'web',stack:'Point of Sale',title:'Aplikasi POS',desc:'Aplikasi kasir (Point of Sale) untuk mencatat dan mengelola transaksi penjualan.',scene:'pos'},
-  {cat:'web',stack:'Inventory System',title:'Sistem Inventaris Stok',desc:'Aplikasi untuk mencatat dan memantau stok barang, termasuk barang masuk dan keluar.',scene:'inventory',images:['img/inventoris.PNG']},
-  {cat:'web',stack:'Information System',title:'Sistem Informasi Desa',desc:'Aplikasi web sistem informasi desa untuk pengelolaan data dan pelayanan kepada masyarakat desa.',scene:'village'},
-  {cat:'web',stack:'Web Application',title:'Web Booking',desc:'Website untuk melakukan pemesanan (booking) layanan secara online.',scene:'wedding',images:['img/booking.PNG']},
-  {cat:'web',stack:'Company Profile',title:'Website Company Profile',desc:'Website company profile untuk memperkenalkan profil, layanan, dan informasi perusahaan.',scene:'company',images:['img/company_profile.PNG']},
-  {cat:'data',stack:'Sentiment Analysis',title:'Analisis Sentimen Performa Dosen',desc:'Sistem analisis sentimen untuk menilai performa dosen berdasarkan umpan balik yang diberikan.',scene:'sentiment'},
-  {cat:'mobile',stack:'Mobile App',title:'Aplikasi Mobile Ujian &amp; Fasilitas Kampus',desc:'Aplikasi mobile untuk kebutuhan ujian dan fasilitas di lingkungan kampus.',scene:'mobile'},
-];
-
-/* ilustrasi mini dari HTML/CSS, animasi jalan saat kartu muncul */
-const bar=(w,d,c='')=>`<i class="b ${c}" style="width:${w};--d:${d}"></i>`;
-const chrome=`<div class="bar"><i></i><i></i><i></i></div>`;
-const scenes={
-  pos:()=>`<div class="pos"><div class="g">${[0,1,2,3,4,5].map(i=>`<span class="b" style="--d:${i*70}"></span>`).join('')}</div>
-    <div class="pn">${bar('70%',300,'a')}${bar('90%',380)}${bar('60%',440)}${bar('80%',500)}${bar('100%',600,'a')}</div></div>`,
-  inventory:()=>`<div class="pn">${[80,55,18,65].map((w,i)=>`<div class="row" style="animation:pop .6s var(--ease) both;animation-delay:${i*110}ms"><span class="sq"></span><span class="ln"><i style="width:75%"></i><i style="width:40%"></i></span><span class="lv ${w<30?'low':''}" style="width:${w*.7}px"></span></div>`).join('')}</div>`,
-  village:()=>`<div class="pn"><div class="vl"><div class="donut"></div><div class="ln" style="gap:.55rem">${bar('100%',200,'a')}${bar('75%',280)}${bar('55%',360)}</div></div></div>`,
-  wedding:()=>`<div class="pn" style="width:62%"><i class="b a" style="width:50%;--d:0"></i><div class="cal">${Array.from({length:28},(_,i)=>`<span class="${i===17?'hi':''}" style="--d:${100+i*18}"></span>`).join('')}</div></div>`,
-  company:()=>`<div class="win">${chrome}<div class="pg">${bar('70%',100,'a')}${bar('90%',180,'')}${bar('55%',240)}
-    <i class="b a" style="width:4.5rem;height:1.4rem;--d:320"></i>
-    <div class="g3">${[0,1,2].map(i=>`<i class="b" style="height:2.8rem;border-radius:10px;--d:${420+i*90}"></i>`).join('')}</div></div></div>`,
-  sentiment:()=>`<div class="pn" style="width:78%"><div class="vl" style="align-items:stretch">
-    <div style="flex:1;display:grid;gap:.6rem">${['var(--aqua)','#FBBF24','var(--pink)'].map((c,i)=>`<div class="row" style="animation:pop .6s var(--ease) both;animation-delay:${i*120}ms"><span class="face" style="background:${c}"></span><span class="ln"><i style="width:${85-i*15}%"></i><i style="width:45%"></i></span></div>`).join('')}</div>
-    <div class="chart" style="flex:.8;align-self:end">${[['var(--aqua)',90],['#FBBF24',55],['var(--pink)',30]].map(([c,h],i)=>`<span style="--h:${h}%;--d:${400+i*120};background:${c}"></span>`).join('')}</div></div></div>`,
-  mobile:()=>`<div class="phone">${bar('55%',0,'a')}${[0,1,2].map(i=>`<div class="row" style="animation:pop .6s var(--ease) both;animation-delay:${150+i*120}ms"><span class="sq" style="border-radius:50%;width:1.3rem;height:1.3rem"></span><span class="ln"><i style="width:${85-i*14}%"></i><i style="width:45%"></i></span></div>`).join('')}${bar('100%',600,'a')}</div>`,
-};
-const lock=`<svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`;
-const visual=(p)=>p.images?`<div class="snap">${p.images.map((n,k)=>`<img src="${typeof n==='number'?`img/${n}.png`:n}" alt="${p.title}, screenshot ${k+1}" loading="lazy">`).join('')}</div>`:scenes[p.scene]();
-
-$('#projects').innerHTML=projects.map(p=>`
-  <article class="cd rv" data-cat="${p.cat}">
-    <div class="vis${p.images?' photo':''}" role="img" aria-label="${p.images?"Tampilan":"Ilustrasi"} proyek ${p.title}"></div>
-    <div class="txt">
-      <span class="chip">${p.stack}</span>
-      <h2>${p.title}</h2>
-      <p lang="id">${p.desc}</p>
-      <p class="pv">${lock} Private project, source code is not public</p>
-    </div>
-  </article>`).join('');
-
-/* isi visual hanya saat kartu terlihat supaya animasinya terlihat */
-const cards=$$('.cd');
-const io=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;
-  const c=e.target,i=cards.indexOf(c),vis=$('.vis',c);
-  if(!vis.innerHTML)vis.innerHTML=visual(projects[i]);
-  c.classList.add('on');io.unobserve(c);
-}),{threshold:.2});
-cards.forEach(c=>io.observe(c));
-$$('.rv:not(.cd)').forEach(el=>{const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){el.classList.add('on');o.disconnect()}},{threshold:.2});o.observe(el)});
-
-/* filter */
-$('#filters').addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  $$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  const f=b.dataset.f;let n=0;
-  cards.forEach(c=>{
-    const ok=f==='all'||c.dataset.cat===f;
-    c.classList.toggle('off',!ok);c.classList.remove('show');
-    if(ok){c.classList.add('on');const vis=$('.vis',c);if(!vis.innerHTML)vis.innerHTML=visual(projects[cards.indexOf(c)]);
-      void c.offsetWidth;c.style.animationDelay=(n++*70)+'ms';c.classList.add('show')}
-  });
-});
-
-/* spotlight kartu */
-cards.forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
-
-/* cahaya kursor + tombol magnetik */
-if(fine&&!reduce){
-  const g=$('#glow');let x=innerWidth/2,y=200,tx=x,ty=y;
-  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY},{passive:true});
-  (function f(){x+=(tx-x)*.08;y+=(ty-y)*.08;g.style.transform=`translate3d(${x}px,${y}px,0)`;requestAnimationFrame(f)})();
-  $$('.mag').forEach(el=>{
-    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`});
-    el.addEventListener('pointerleave',()=>{el.style.transform=''});
-  });
-}else $('#glow').style.display='none';
-</script>
+  <div class="copy"><span>&copy; <span class="yr">2026</span> AR. Semua hak dilindungi.</span><span>Konsultasi tanpa kewajiban</span></div>
+</div></footer>
+<dialog id="dlg" aria-label="Detail"><button class="dx" type="button" aria-label="Tutup">&times;</button><div class="dd"></div></dialog>
+<a class="fab" href="https://wa.me/6283155867906?text=Halo%2C%20saya%20mau%20konsultasi%20soal%20proyek." target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat WhatsApp</span></a>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
