@@ -39,6 +39,28 @@ $$('.yr').forEach(e=>e.textContent=new Date().getFullYear());
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 $$('.rv').forEach(el=>io.observe(el));
 
+/* ===== ilustrasi gaya poster ===== */
+const ART=(()=>{
+  const L='#3B3D33',S='#9DB398',T='#D2704E',B='#E8D9BF',W='#FFFDF8';
+  const star=(x,y,r,c)=>`<path d="M${x} ${y-r}q${r*.2} ${r*.8} ${r} ${r}q-${r*.8} ${r*.2}-${r} ${r}q-${r*.2}-${r*.8}-${r}-${r}q${r*.8}-${r*.2} ${r}-${r}z" fill="${c}"/>`;
+  const leaf=(x,y,c,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 0C-13-10-13-30 0-42 13-30 13-10 0 0z" fill="${c}"/><path d="M0 0v-32" stroke="${L}" stroke-width="1" opacity=".45"/></g>`;
+  const bubble=(x,y,c)=>`<g transform="translate(${x} ${y})"><path d="M0 6q0-6 6-6h24q6 0 6 6v14q0 6-6 6H14l-9 8 2-8q-7 0-7-6z" fill="${c}" stroke="${L}" stroke-width="2"/><circle cx="12" cy="13" r="2" fill="${L}"/><circle cx="24" cy="13" r="2" fill="${L}"/><path d="M13 18q5 4 10 0" stroke="${L}" stroke-width="1.6" fill="none"/></g>`;
+  const cup=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M0 0h26v12a13 13 0 01-26 0z" fill="${W}" stroke="${L}" stroke-width="2"/><path d="M26 4c10-2 9 13-2 11" fill="none" stroke="${L}" stroke-width="2"/><ellipse cx="13" cy="1" rx="11" ry="3" fill="#8a5a35"/><path d="M9-7c-4-5 3-7 0-12M18-7c-4-5 3-7 0-12" stroke="${B}" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>`;
+  const box=(x,y,w,h,f,r=6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${L}" stroke-width="2"/>`;
+  const bar=(x,y,h,c)=>`<rect x="${x}" y="${y-h}" width="9" height="${h}" rx="2" fill="${c}"/>`;
+  const line=(x,y,w,c=B)=>`<rect x="${x}" y="${y}" width="${w}" height="5" rx="2.5" fill="${c}"/>`;
+  const wrap=body=>`<svg viewBox="0 0 240 170"><path d="M34 120C8 82 44 22 98 34c34 8 50-20 90 0s48 76 18 104-68 4-106 16-48-2-66-34z" fill="${B}" opacity=".5"/><ellipse cx="120" cy="152" rx="98" ry="8" fill="${B}"/>${body}</svg>`;
+  return {
+   web:wrap(leaf(36,146,S,-24)+leaf(46,146,S,14)+box(56,36,132,92,B,9)+box(64,44,116,76,W,3)+`<circle cx="71" cy="51" r="2.4" fill="${T}"/><circle cx="79" cy="51" r="2.4" fill="#E3AE4F"/><circle cx="87" cy="51" r="2.4" fill="${S}"/>`+line(72,62,44,S)+line(72,73,34)+line(72,82,40)+`<rect x="72" y="94" width="28" height="11" rx="5.5" fill="${T}"/><rect x="124" y="60" width="48" height="48" rx="6" fill="${S}" opacity=".45"/><circle cx="160" cy="72" r="6" fill="${T}"/><path d="M124 104l16-22 12 14 8-8 12 16z" fill="${S}"/>`+`<path d="M44 128h156l-6 14q-2 5-8 5H58q-6 0-8-5z" fill="${W}" stroke="${L}" stroke-width="2"/>`+line(105,132,34)+cup(196,126)+star(30,58,11,S)+star(208,40,8,T)),
+   mobile:wrap(leaf(196,148,T,42)+leaf(186,148,S,8)+`<g transform="rotate(-8 90 90)">`+box(58,22,66,128,B,14)+box(64,32,54,108,W,8)+line(72,40,28,S)+box(72,52,38,28,'#EEF2E9',6)+box(72,86,38,16,W,5)+box(72,108,38,16,W,5)+`<circle cx="80" cy="66" r="7" fill="${T}"/>`+line(90,61,16)+line(90,70,12)+`</g><g transform="rotate(9 156 96)">`+box(126,34,62,120,L,14)+box(131,42,52,104,W,9)+`</g>`+bubble(139,76,B)+bubble(28,42,S)+star(206,56,10,T)+star(42,112,7,S)),
+   webapp:wrap(leaf(40,148,S,-18)+box(46,28,150,100,B,9)+box(54,36,134,84,W,4)+`<rect x="54" y="36" width="30" height="84" fill="${S}" opacity=".5"/>`+line(60,46,18,W)+line(60,58,18,W)+line(60,70,18,W)+box(92,44,54,40,W,4)+bar(99,78,14,T)+bar(112,78,22,B)+bar(125,78,29,S)+`<circle cx="168" cy="63" r="15" fill="${S}"/><path d="M168 63V48a15 15 0 0114 20z" fill="${T}"/>`+box(92,92,88,20,W,4)+line(100,100,50)+`<rect x="158" y="98" width="16" height="9" rx="4" fill="${T}"/><path d="M110 128h22l4 16h-30z" fill="${W}" stroke="${L}" stroke-width="2"/>`+box(92,144,58,6,W,3)+`<g transform="translate(202 112)"><circle r="17" fill="none" stroke="${T}" stroke-width="7" stroke-dasharray="7 6.35"/><circle r="13" fill="${T}"/><circle r="5" fill="${W}"/></g>`+star(32,50,10,T)+star(214,48,8,S)),
+   api:wrap(`<path d="M150 52c0-20 30-28 40-10 22-4 26 28 4 30h-40c-16 0-18-20-4-20z" fill="${W}" stroke="${L}" stroke-width="2"/>`+[0,1,2].map(i=>box(48,66+i*27,88,23,i===1?B:W,7)+`<circle cx="62" cy="${77.5+i*27}" r="4" fill="${[S,T,S][i]}"/><circle cx="74" cy="${77.5+i*27}" r="4" fill="${B}" stroke="${L}"/>`+line(92,75+i*27,32,i===1?W:B)).join('')+`<path d="M136 78h24v-6M136 105h44v18M136 132h24" fill="none" stroke="${L}" stroke-width="2" stroke-dasharray="4 4"/><circle cx="180" cy="132" r="17" fill="${S}" stroke="${L}" stroke-width="2"/><path d="M172 132l6 6 11-12" fill="none" stroke="${W}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`+leaf(36,148,S,-20)+leaf(214,150,T,34)+star(36,52,10,T)+star(122,40,8,S)),
+   start:wrap(leaf(48,148,S,-20)+leaf(194,148,T,24)+`<g transform="rotate(32 120 82)"><path d="M120 22c24 20 30 56 18 92h-36c-12-36-6-72 18-92z" fill="${W}" stroke="${L}" stroke-width="2"/><circle cx="120" cy="64" r="13" fill="${S}" stroke="${L}" stroke-width="2"/><path d="M102 88l-20 22 4 18 20-16zM138 88l20 22-4 18-20-16z" fill="${T}" stroke="${L}" stroke-width="2" stroke-linejoin="round"/><path d="M108 116h24l-4 10h-16z" fill="${B}" stroke="${L}" stroke-width="2"/><path d="M110 130q10 34 20 0-10 10-20 0z" fill="#E3AE4F"/></g>`+star(52,48,11,S)+star(196,54,9,T)+star(76,112,6,T)),
+   custom:wrap(leaf(40,148,S,-22)+leaf(204,148,S,20)+`<g stroke="${L}" stroke-width="2" stroke-linejoin="round"><path d="M62 52h28c-6-18 24-18 18 0h24v30c18-6 18 24 0 18v34H98c6-18-24-18-18 0H62v-30c18 6 18-24 0-18z" fill="${S}"/><g transform="rotate(14 164 92)"><path d="M154 42h22v82l-11 18-11-18z" fill="#E3AE4F"/><path d="M154 42h22v-6q0-8-11-8t-11 8z" fill="${T}"/><path d="M154 124h22" fill="none"/></g></g>`+star(46,40,9,T)+star(202,44,11,S)+star(142,34,6,T))
+  };
+})();
+document.querySelectorAll('[data-art]').forEach(e=>e.innerHTML=ART[e.dataset.art]);
+
 /* ===== tabel harga ===== */
 const tabs=$('#tabs'),plans=$('#plans');
 function pick(i,k){
@@ -51,9 +73,11 @@ function showService(i){
   $$('button',tabs).forEach((b,k)=>b.setAttribute('aria-selected',k===i));
   $('#sdesc').textContent=s.desc;
   plans.innerHTML=s.plans.map((p,k)=>`
-    <article class="plan${p.hot?' hot':''}" style="--i:${k}">
+    <article class="plan poster${p.hot?' hot':''}" style="--i:${k}">
+      <span class="rbow" aria-hidden="true"></span><span class="pbrand">Artech Dev</span>
       ${p.hot?'<span class="badge">PALING LARIS</span>':''}
       <h3>${p.name}</h3><p class="for">${p.for}</p>
+      <span class="part" aria-hidden="true">${ART[['start',s.id,'custom'][k]]}</span>
       <p class="price"><small>${p.price?'Mulai dari':'Harga'}</small><b>${p.price?'Rp '+idr.format(p.price):'Cek harga dulu'}</b></p>
       <ul class="ft">${p.f.map(x=>`<li>${x}</li>`).join('')}</ul>
       <button class="btn ${p.hot?'gold':'navy'}" data-pick="${i},${k}">${p.price?'Pilih paket ini':'Ceritakan kebutuhan Anda'}</button>

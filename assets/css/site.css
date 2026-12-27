@@ -376,3 +376,37 @@ dialog#dlg::backdrop{background:rgba(52,48,38,.65)}
 
 .brand{display:flex;align-items:center;gap:.6rem}.brand b{font-weight:900;font-size:1.2rem;color:var(--ink);white-space:nowrap}
 @media(max-width:1180px) and (min-width:901px){.bar .brand b{display:none}}
+
+/* ===== kartu bergaya poster ===== */
+.posters{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr))}
+.poster{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;padding:1.5rem 1.3rem 1.6rem;border-radius:28px;background:#FAF6EC;border:1px solid var(--line);box-shadow:0 26px 40px -30px rgba(88,80,60,.7);transition:transform .45s var(--ease),box-shadow .45s}
+.poster::before,.poster::after{content:"";position:absolute;z-index:-1}
+.poster::before{left:-4.5rem;top:-4rem;width:10rem;height:11rem;background:#BCC9B4;border-radius:58% 42% 62% 38%/45% 55% 45% 55%}
+.poster::after{right:-5rem;bottom:-4.5rem;width:12rem;height:11rem;background:#EFE4D0;border-radius:42% 58% 38% 62%/58% 45% 55% 42%}
+.poster:hover{transform:translateY(-8px) rotate(-.5deg);box-shadow:0 40px 56px -32px rgba(88,80,60,.85)}
+.rbow{position:absolute;right:.9rem;top:1rem;width:3.4rem;height:1.7rem;border:6px solid #D2704E;border-bottom:0;border-radius:3.4rem 3.4rem 0 0}
+.rbow::after{content:"";position:absolute;left:3px;right:3px;top:3px;bottom:0;border:5px solid #9DB398;border-bottom:0;border-radius:3rem 3rem 0 0}
+.pbrand{font-weight:900;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-d);margin-bottom:1rem}
+.poster h3{position:relative;font-size:1.55rem;font-weight:900;line-height:1.08;color:#2B2B27;text-wrap:balance;min-height:3.4rem;display:grid;place-items:center}
+.poster>p{margin-top:.5rem;font-size:.95rem;font-weight:700;color:#55594C;text-wrap:balance;line-height:1.4;min-height:2.7rem}
+.part{display:block;width:100%;margin:.8rem 0 .5rem}.part svg{display:block;width:100%;height:auto;transition:transform .6s var(--ease)}
+.poster:hover .part svg{transform:scale(1.06)}
+.ptags{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .5rem;padding:.45rem .8rem;border-radius:12px;background:#F0E8D8;font-weight:800;font-size:.78rem}
+.ptags i{font-style:normal;display:inline-flex;align-items:center;gap:.5rem}
+.ptags i+i::before{content:"";width:.35rem;height:.35rem;border-radius:50%;background:#9DB398}
+.pprice{margin:.9rem 0 .8rem;font-size:.86rem;color:var(--muted)}.pprice b{display:block;font-size:1.45rem;font-weight:900;color:#2B2B27}
+.pcta{margin-top:auto;width:100%;padding:.75rem;border-radius:999px;background:#CB603C;color:#fff;font-weight:900;box-shadow:0 14px 22px -14px #CB603C}
+.plan.poster{align-items:stretch;text-align:center;overflow:visible;clip-path:inset(-1rem -1px -1px -1px round 28px);padding:1.6rem 1.6rem}
+.plan.poster::before{left:0;top:0;width:6rem;height:6.5rem;border-radius:28px 0 70% 40%/28px 0 60% 70%}
+.plan.poster::after{right:0;bottom:0;width:8rem;height:7rem;border-radius:70% 0 28px 0/80% 0 28px 0}
+.plan.poster h3{min-height:0;display:block}
+.plan.poster .for{font-weight:700;min-height:2.9rem}
+.plan.poster .part{max-width:15rem;margin-inline:auto}
+.plan.poster .price{margin:.4rem 0 1.1rem;justify-items:center}
+.plan.poster .ft{text-align:left}
+.plan.poster .badge{position:static;align-self:center;margin:-.4rem 0 .7rem}
+.plan.poster.hot{background:#E3EBDD;color:var(--ink);border:2.5px solid #56704F}
+.plan.poster.hot::before{background:#9DB398}
+.plan.poster.hot h3{color:#2B2B27}
+.plan.poster.hot .for,.plan.poster.hot .price small{color:#55594C}
+.plan.poster.hot .price b{color:#A8482A}
