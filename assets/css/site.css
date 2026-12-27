@@ -373,3 +373,6 @@ footer a:hover{color:var(--blue)}
 dialog#dlg{background:var(--card)}
 dialog#dlg::backdrop{background:rgba(52,48,38,.65)}
 @media(max-width:1060px) and (min-width:901px){.menu a.l{padding:.5rem .55rem;font-size:.88rem}}
+
+.brand{display:flex;align-items:center;gap:.6rem}.brand b{font-weight:900;font-size:1.2rem;color:var(--ink);white-space:nowrap}
+@media(max-width:1180px) and (min-width:901px){.bar .brand b{display:none}}

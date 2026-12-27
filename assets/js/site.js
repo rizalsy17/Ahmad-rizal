@@ -1,4 +1,4 @@
-/* AR · skrip bersama semua halaman */
+/* Artech Dev · skrip bersama semua halaman */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const WA='6283155867906';            // 0831 5586 7906 (format internasional, tanpa +)
 const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
