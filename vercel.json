@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/portfolio.html",
+      "destination": "/showcase.html",
+      "permanent": true
+    }
+  ]
+}

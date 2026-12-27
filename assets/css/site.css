@@ -410,3 +410,19 @@ dialog#dlg::backdrop{background:rgba(52,48,38,.65)}
 .plan.poster.hot h3{color:#2B2B27}
 .plan.poster.hot .for,.plan.poster.hot .price small{color:#55594C}
 .plan.poster.hot .price b{color:#A8482A}
+
+/* ===== banner beranda ===== */
+.hart{position:relative;max-width:36rem;width:100%;margin-inline:auto}
+.hart [data-art]{display:block;aspect-ratio:6/5}.hart svg{display:block;width:100%;height:auto;animation:bob 8s ease-in-out infinite}
+.hart .rbow{right:6%;top:0;width:5.6rem;height:2.8rem;border-width:9px;border-radius:6rem 6rem 0 0}.hart .rbow::after{left:4px;right:4px;top:4px;border-width:8px}
+.hart b{position:absolute;padding:.45rem 1rem;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 22px -14px rgba(88,80,60,.8);font-size:.85rem;font-weight:900;color:#2B2B27;animation:bob 6s ease-in-out infinite}
+.hart .stk1{left:0;top:8%}.hart .stk2{right:0;top:30%;animation-delay:-2s}.hart .stk3{left:2%;top:52%;animation-delay:-4s}.hart .stk4{left:44%;bottom:-.4rem;background:#CB603C;color:#fff;animation-delay:-1s}
+/* ===== ubin demo ===== */
+.demos{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.dtile{display:flex;flex-direction:column;gap:.35rem;padding:1.4rem;border-radius:24px;background:var(--card);border:1px solid var(--line);transition:transform .35s var(--ease),box-shadow .35s}
+.dtile:hover{transform:translateY(-5px);box-shadow:0 26px 36px -28px rgba(88,80,60,.9)}
+.dtile span{display:grid;place-items:center;width:3rem;height:3rem;border-radius:16px;background:#E3EBDD;margin-bottom:.6rem}
+.dtile svg{width:1.5rem;height:1.5rem;fill:none;stroke:var(--sage-d);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dtile b{font-size:1.1rem;font-weight:900}.dtile small{color:var(--muted);font-size:.9rem}
+.dtile i{margin-top:auto;padding-top:.8rem;font-style:normal;font-weight:900;color:var(--blue)}
+.dtile.all{background:#E3EBDD;justify-content:center}

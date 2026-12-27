@@ -51,6 +51,17 @@ const ART=(()=>{
   const line=(x,y,w,c=B)=>`<rect x="${x}" y="${y}" width="${w}" height="5" rx="2.5" fill="${c}"/>`;
   const wrap=body=>`<svg viewBox="0 0 240 170"><path d="M34 120C8 82 44 22 98 34c34 8 50-20 90 0s48 76 18 104-68 4-106 16-48-2-66-34z" fill="${B}" opacity=".5"/><ellipse cx="120" cy="152" rx="98" ry="8" fill="${B}"/>${body}</svg>`;
   return {
+   hero:`<svg viewBox="0 0 480 400"><path d="M62 280C14 190 84 44 204 72c74 18 112-46 194 4s98 178 34 244-150 8-236 40S96 344 62 280z" fill="${B}" opacity=".6"/><ellipse cx="240" cy="356" rx="212" ry="14" fill="${B}"/>
+    ${leaf(66,346,S,-28)}${leaf(78,346,S,2)}${leaf(92,348,S,30)}${leaf(420,348,T,40)}${leaf(404,348,S,12)}
+    ${box(84,82,296,208,B,16)}${box(98,96,268,180,W,6)}<circle cx="112" cy="110" r="4.5" fill="${T}"/><circle cx="126" cy="110" r="4.5" fill="#E3AE4F"/><circle cx="140" cy="110" r="4.5" fill="${S}"/>
+    <path d="M98 122h268" stroke="${B}" stroke-width="2"/><rect x="108" y="132" width="58" height="134" rx="8" fill="${B}" opacity=".55"/><rect x="115" y="142" width="44" height="14" rx="5" fill="${S}"/>${line(122,168,32,W)}${line(122,186,32,W)}${line(122,204,32,W)}${line(122,222,32,W)}
+    ${box(176,132,106,72,W,8)}${line(186,140,34)}${bar(188,196,18,T)}${bar(206,196,30,B)}${bar(224,196,22,S)}${bar(242,196,40,T)}${bar(260,196,48,S)}<path d="M190 172l20-12 18 8 36-24m-12-2l12 2-3 12" fill="none" stroke="${S}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    ${box(290,132,68,72,W,8)}<circle cx="324" cy="166" r="22" fill="${S}"/><path d="M324 166v-22a22 22 0 0121 29z" fill="${T}"/>
+    ${box(176,212,56,52,W,8)}<circle cx="204" cy="232" r="11" fill="${S}"/><path d="M199 234q5 4 10 0" stroke="${L}" stroke-width="1.6" fill="none"/>${line(190,250,28)}${box(240,212,56,52,W,8)}<circle cx="268" cy="232" r="11" fill="${T}"/><path d="M263 234q5 4 10 0" stroke="${L}" stroke-width="1.6" fill="none"/>${line(254,250,28)}
+    <path d="M62 290h340l-12 30q-4 12-18 12H92q-14 0-18-12z" fill="${W}" stroke="${L}" stroke-width="2.5"/>${line(196,296,74)}
+    <g transform="rotate(9 388 268)">${box(346,180,84,166,B,18)}${box(354,190,68,146,W,10)}<rect x="374" y="194" width="28" height="7" rx="3.5" fill="${L}"/><g transform="translate(364 232) scale(1.3)">${bubble(0,0,B)}</g>${line(366,296,44,S)}${line(372,308,32)}</g>
+    <g transform="translate(36 296) scale(1.7)">${cup(0,0)}</g>
+    ${star(56,110,17,S)}${star(36,160,9,T)}${star(424,92,13,T)}${star(452,140,8,S)}${star(190,48,10,T)}</svg>`,
    web:wrap(leaf(36,146,S,-24)+leaf(46,146,S,14)+box(56,36,132,92,B,9)+box(64,44,116,76,W,3)+`<circle cx="71" cy="51" r="2.4" fill="${T}"/><circle cx="79" cy="51" r="2.4" fill="#E3AE4F"/><circle cx="87" cy="51" r="2.4" fill="${S}"/>`+line(72,62,44,S)+line(72,73,34)+line(72,82,40)+`<rect x="72" y="94" width="28" height="11" rx="5.5" fill="${T}"/><rect x="124" y="60" width="48" height="48" rx="6" fill="${S}" opacity=".45"/><circle cx="160" cy="72" r="6" fill="${T}"/><path d="M124 104l16-22 12 14 8-8 12 16z" fill="${S}"/>`+`<path d="M44 128h156l-6 14q-2 5-8 5H58q-6 0-8-5z" fill="${W}" stroke="${L}" stroke-width="2"/>`+line(105,132,34)+cup(196,126)+star(30,58,11,S)+star(208,40,8,T)),
    mobile:wrap(leaf(196,148,T,42)+leaf(186,148,S,8)+`<g transform="rotate(-8 90 90)">`+box(58,22,66,128,B,14)+box(64,32,54,108,W,8)+line(72,40,28,S)+box(72,52,38,28,'#EEF2E9',6)+box(72,86,38,16,W,5)+box(72,108,38,16,W,5)+`<circle cx="80" cy="66" r="7" fill="${T}"/>`+line(90,61,16)+line(90,70,12)+`</g><g transform="rotate(9 156 96)">`+box(126,34,62,120,L,14)+box(131,42,52,104,W,9)+`</g>`+bubble(139,76,B)+bubble(28,42,S)+star(206,56,10,T)+star(42,112,7,S)),
    webapp:wrap(leaf(40,148,S,-18)+box(46,28,150,100,B,9)+box(54,36,134,84,W,4)+`<rect x="54" y="36" width="30" height="84" fill="${S}" opacity=".5"/>`+line(60,46,18,W)+line(60,58,18,W)+line(60,70,18,W)+box(92,44,54,40,W,4)+bar(99,78,14,T)+bar(112,78,22,B)+bar(125,78,29,S)+`<circle cx="168" cy="63" r="15" fill="${S}"/><path d="M168 63V48a15 15 0 0114 20z" fill="${T}"/>`+box(92,92,88,20,W,4)+line(100,100,50)+`<rect x="158" y="98" width="16" height="9" rx="4" fill="${T}"/><path d="M110 128h22l4 16h-30z" fill="${W}" stroke="${L}" stroke-width="2"/>`+box(92,144,58,6,W,3)+`<g transform="translate(202 112)"><circle r="17" fill="none" stroke="${T}" stroke-width="7" stroke-dasharray="7 6.35"/><circle r="13" fill="${T}"/><circle r="5" fill="${W}"/></g>`+star(32,50,10,T)+star(214,48,8,S)),
@@ -108,17 +119,6 @@ if(sv&&pk){
     st.textContent='Membuka WhatsApp dengan pesan Anda…';
   });
 }
-
-/* ===== filter portofolio ===== */
-const filters=$('#filters');
-if(filters){
-  filters.addEventListener('click',e=>{
-    const b=e.target.closest('button');if(!b)return;
-    $$('button',filters).forEach(x=>x.setAttribute('aria-pressed',x===b));
-    $$('.pcard').forEach(w=>w.classList.toggle('off',b.dataset.f!=='all'&&w.dataset.cat!==b.dataset.f));
-  });
-}
-
 
 /* ===== detail / lightbox ===== */
 const dlg=$('#dlg');
