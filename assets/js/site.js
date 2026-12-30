@@ -8,21 +8,21 @@ document.documentElement.classList.add('js');
 /* ===== data layanan & harga (harga mulai dari, dalam rupiah) ===== */
 const SERVICES=[
   {id:'web',name:'Website & company profile',desc:'Situs cepat dan rapi yang memperkenalkan bisnis Anda, membangun kepercayaan, dan mudah diperbarui oleh tim Anda.',plans:[
-    {name:'Landing page',for:'Satu halaman untuk promosi produk atau layanan',price:1500000,f:['1 halaman responsif','Form kontak atau tombol WhatsApp','SEO dasar (agar mudah ditemukan)','Animasi halus']},
-    {name:'Company profile',for:'Situs lengkap untuk bisnis Anda',price:3500000,hot:true,f:['Hingga 6 halaman','Panel admin untuk ubah konten','Struktur siap SEO','Bantuan domain dan hosting']},
-    {name:'Website custom',for:'Fitur khusus atau integrasi layanan lain',price:null,f:['Booking, katalog, atau blog','Desain custom','Terhubung ke layanan lain','Sesuai lingkup proyek']}]},
+    {name:'Landing page',for:'Satu halaman untuk promosi produk atau layanan',price:1500000,f:['1 halaman responsif','Form kontak atau tombol WhatsApp','SEO dasar (agar mudah ditemukan)','Animasi halus','Gratis revisi 2 bulan']},
+    {name:'Company profile',for:'Situs lengkap untuk bisnis Anda',price:3500000,hot:true,f:['Hingga 6 halaman','Panel admin untuk ubah konten','Struktur siap SEO','Bantuan domain dan hosting','Gratis revisi 2 bulan']},
+    {name:'Website custom',for:'Fitur khusus atau integrasi layanan lain',price:null,f:['Booking, katalog, atau blog','Desain custom','Terhubung ke layanan lain','Sesuai lingkup proyek','Gratis revisi 2 bulan']}]},
   {id:'mobile',name:'Aplikasi mobile',desc:'Aplikasi Android dan iOS dari satu basis kode, terhubung ke sistem di belakangnya.',plans:[
-    {name:'Starter app',for:'Aplikasi sederhana untuk menguji ide',price:8000000,f:['Hingga 5 layar','Android dan iOS','Terhubung ke sistem dasar','Panduan rilis ke toko aplikasi']},
-    {name:'Standard app',for:'Aplikasi lengkap dengan akun dan data',price:15000000,hot:true,f:['Hingga 12 layar','Login dan akun pengguna','Sistem di belakangnya termasuk','Diuji sebelum rilis']},
-    {name:'App custom',for:'Alur rumit atau integrasi khusus',price:null,f:['Pembayaran, peta, atau notifikasi','Desain tampilan custom','Dashboard admin','Sesuai lingkup proyek']}]},
+    {name:'Starter app',for:'Aplikasi sederhana untuk menguji ide',price:8000000,f:['Hingga 5 layar','Android dan iOS','Terhubung ke sistem dasar','Panduan rilis ke toko aplikasi','Gratis revisi 2 bulan']},
+    {name:'Standard app',for:'Aplikasi lengkap dengan akun dan data',price:15000000,hot:true,f:['Hingga 12 layar','Login dan akun pengguna','Sistem di belakangnya termasuk','Diuji sebelum rilis','Gratis revisi 2 bulan']},
+    {name:'App custom',for:'Alur rumit atau integrasi khusus',price:null,f:['Pembayaran, peta, atau notifikasi','Desain tampilan custom','Dashboard admin','Sesuai lingkup proyek','Gratis revisi 2 bulan']}]},
   {id:'webapp',name:'Sistem & dashboard',desc:'Panel admin, sistem pemesanan, kasir, inventaris, dan alat kerja internal yang dipakai tim Anda tiap hari.',plans:[
-    {name:'Sistem dasar',for:'Satu alat sederhana pengganti spreadsheet',price:5000000,f:['Login dan peran pengguna','Hingga 3 modul','Tabel data dan pencarian','Tampilan responsif']},
-    {name:'Sistem standar',for:'Sistem lengkap untuk operasional harian',price:12000000,hot:true,f:['Hingga 8 modul','Laporan dan ekspor','Dashboard grafik','Pelatihan dan serah terima']},
-    {name:'Sistem custom',for:'Sistem besar dengan aturan khusus',price:null,f:['Alur kerja kompleks','Terhubung ke aplikasi lain','Desain custom','Sesuai lingkup proyek']}]},
+    {name:'Sistem dasar',for:'Satu alat sederhana pengganti spreadsheet',price:5000000,f:['Login dan peran pengguna','Hingga 3 modul','Tabel data dan pencarian','Tampilan responsif','Gratis revisi 2 bulan']},
+    {name:'Sistem standar',for:'Sistem lengkap untuk operasional harian',price:12000000,hot:true,f:['Hingga 8 modul','Laporan dan ekspor','Dashboard grafik','Pelatihan dan serah terima','Gratis revisi 2 bulan']},
+    {name:'Sistem custom',for:'Sistem besar dengan aturan khusus',price:null,f:['Alur kerja kompleks','Terhubung ke aplikasi lain','Desain custom','Sesuai lingkup proyek','Gratis revisi 2 bulan']}]},
   {id:'media',name:'Poster & video interaktif',desc:'Poster promosi, video motion graphic, dan konten interaktif supaya bisnis Anda lebih dilirik di media sosial dan WhatsApp.',plans:[
-    {name:'Poster promosi',for:'Desain siap unggah untuk promo atau pengumuman',price:null,f:['Desain sesuai warna brand','Ukuran feed dan status','File siap unggah','Teks ajakan yang jelas']},
-    {name:'Video motion graphic',for:'Video pendek yang menjelaskan produk atau layanan',price:null,hot:true,f:['Alur cerita dan teks','Animasi bergerak','Musik latar','Versi feed atau status']},
-    {name:'Konten interaktif',for:'Undangan, katalog, atau presentasi yang bisa diklik',price:null,f:['Halaman yang bisa dibuka dari tautan','Animasi dan tombol','Tombol WhatsApp','Sesuai lingkup proyek']}]},
+    {name:'Poster promosi',for:'Desain siap unggah untuk promo atau pengumuman',price:75000,f:['Desain sesuai warna brand','Ukuran feed dan status','File siap unggah','Teks ajakan yang jelas','Gratis 3x revisi']},
+    {name:'Video motion graphic',for:'Video pendek yang menjelaskan produk atau layanan',price:350000,hot:true,f:['Alur cerita dan teks','Animasi bergerak','Musik latar','Versi feed atau status','Gratis 3x revisi']},
+    {name:'Konten interaktif',for:'Undangan, katalog, atau presentasi yang bisa diklik',price:500000,f:['Halaman yang bisa dibuka dari tautan','Animasi dan tombol','Tombol WhatsApp','Sesuai lingkup proyek','Gratis 3x revisi']}]},
 ];
 
 /* ===== header & menu ===== */
