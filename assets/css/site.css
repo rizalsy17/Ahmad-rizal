@@ -426,3 +426,6 @@ dialog#dlg::backdrop{background:rgba(52,48,38,.65)}
 .dtile b{font-size:1.1rem;font-weight:900}.dtile small{color:var(--muted);font-size:.9rem}
 .dtile i{margin-top:auto;padding-top:.8rem;font-style:normal;font-weight:900;color:var(--blue)}
 .dtile.all{background:#E3EBDD;justify-content:center}
+
+/* empat sertifikat: susunan 2 x 2 */
+@media(min-width:760px){.certs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:52rem;margin-inline:auto}}
